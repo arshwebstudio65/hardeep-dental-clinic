@@ -208,7 +208,7 @@ export default function AdminPanel({
         <div className="admin-sidebar-foot">
           <div className="admin-secret-hint">
             <ShieldCheck size={15}/>
-            <span>Secret trigger: type <b>dentist</b> anywhere</span>
+            <span>Secret triggers: type <b>dentist</b> or click footer logo <b>3×</b></span>
           </div>
           <button className="admin-exit-btn" onClick={onClose}>
             <X size={16}/> Back to Website

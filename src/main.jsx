@@ -52,6 +52,9 @@ function Header({ lang, setLang, clinic }) {
             {lang === 'en' ? l.en : l.pa}
           </a>
         ))}
+        <a className="btn btn-small mobile-nav-cta" onClick={() => setOpen(false)} href="#appointment">
+          <CalendarDays size={16}/> {lang === 'en' ? 'Book Appointment' : 'ਅਪਾਇੰਟਮੈਂਟ ਬੁੱਕ ਕਰੋ'}
+        </a>
       </nav>
       <div className="header-actions">
         <button className="lang" onClick={() => setLang(lang === 'en' ? 'pa' : 'en')}>
@@ -166,11 +169,11 @@ function App() {
   const handleSecretTap = () => {
     tapTracker.current.count += 1
     clearTimeout(tapTracker.current.timer)
-    if (tapTracker.current.count >= 5) {
+    if (tapTracker.current.count >= 3) {
       tapTracker.current.count = 0
       setAdminOpen(true)
     } else {
-      tapTracker.current.timer = setTimeout(() => { tapTracker.current.count = 0 }, 2500)
+      tapTracker.current.timer = setTimeout(() => { tapTracker.current.count = 0 }, 2000)
     }
   }
 
